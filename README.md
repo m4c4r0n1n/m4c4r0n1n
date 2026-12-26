@@ -36,4 +36,4 @@
   <img src="https://shrimpcat.chat/api/counter.svg" alt="counter" />
 </div>
 
-<h2 align="center">RNG.</h2>
+<h2 align="center">RNG </h2>
