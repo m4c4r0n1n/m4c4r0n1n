@@ -10,13 +10,6 @@
 
 <br clear="both">
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg">
-    <img src="./assets/languages-light.svg" alt="Rust, Nix, Lua, Luau, Shell, Python, JavaScript, SQL, HTML, CSS, Dockerfile, QML, GLSL, C#, CUDA, PowerShell, Batchfile" width="720" />
-  </picture>
-</div>
-
 <br>
 
 <div align="center">
