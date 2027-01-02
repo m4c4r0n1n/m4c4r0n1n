@@ -22,11 +22,3 @@ I just do shit sometimes
 ###
 
 <br clear="both">
-
-###
-<h2 align="center">Sup</h2>
-<div align="center">
-  <img src="https://shrimpcat.chat/api/counter.svg" alt="counter" />
-</div>
-
-<h2 align="center">RNG </h2>
